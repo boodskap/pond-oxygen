@@ -72,7 +72,7 @@ bool ask(const uint8_t (&request)[oxygenprobe::REQUEST_BYTES], Done done) {
 }
 
 template <uint8_t WORDS>
-bool readProbe(uint16_t address, uint16_t (&words)[WORDS]) {
+bool readProbe(uint16_t address, oxygenprobe::Words<WORDS>& words) {
   uint8_t request[oxygenprobe::REQUEST_BYTES];
   if (!oxygenprobe::buildRead(PROBE_ADDRESS, address, WORDS, request)) return false;
   return ask(request, [&](const uint8_t* got, size_t n) { return oxygenprobe::findRead(got, n, PROBE_ADDRESS, WORDS, words); });

@@ -18,6 +18,11 @@ constexpr uint16_t kPressure = 0x1022;     // kPa x 100
 
 constexpr size_t REQUEST_BYTES = 8;
 
+// The words of an answer. The Arduino IDE can't list a function that has an array between its brackets,
+// so the array has a name here.
+template <uint8_t WORDS>
+using Words = uint16_t[WORDS];
+
 inline uint16_t crc16(const uint8_t* data, size_t length) {
   uint16_t crc = 0xFFFF;
   while (length--) {
