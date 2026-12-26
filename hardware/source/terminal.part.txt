@@ -1,0 +1,16 @@
+partdown 3
+part "Screw terminal" {
+  bought
+  designation "Screw terminal block, 4 ways, 3.5 mm apart, for wires up to 1.5 mm2"
+  mass 4 g
+  color "#3f7f52"
+  // rough: from the maker's usual shape, wires enter from the side of the wire opening
+  let y = 7.6 mm
+  let z = 8.5 mm
+  sketch plan on xy { outline = rect(14 mm, y) }
+  body = extrude(plan, z)
+  sketch entry_plan on body.back { entries = repeat(rect(2.6 mm, 3 mm), at: row(from: [-5.25 mm, 2.8 mm], to: [5.25 mm, 2.8 mm], count: 4)) }
+  entries = cut(entry_plan, depth: 5 mm)
+  screws = hole(body.top, at: row(from: [-5.25 mm, 0], to: [5.25 mm, 0], count: 4), d: 2.6 mm, depth: 2 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

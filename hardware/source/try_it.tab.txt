@@ -1,0 +1,10 @@
+{"title":"Try it","about":"Pull the probe up out of the pond by its cord, and let it down again","show":"world","format":"4.159","physics":8,"result":"simulated",
+ "place":"pond",
+ "design":{"fixed":true,"flexible":["cable"],"hollow":["guard"]},
+ "water":{"cylinder":["6 m","600 mm"],"at":[0,0,"-460 mm"]},
+ "floor":{"z":"-760 mm"},
+ "grips":{"guard":{"kind":"wrap","at":[0,0,"100 mm"],"from":[0,-1,0],"thumb":[0,0,1]}},
+ "ropes":[{"path":[["guard","-25.4 mm",0,"136 mm"],[0,"45 mm","-70 mm"]],"color":"#e07b39","d":"3 mm"},{"path":[["guard","25.4 mm",0,"136 mm"],[0,"45 mm","-70 mm"]],"color":"#e07b39","d":"3 mm"}],
+ "camera":{"from":["28 deg","8 deg"],"at":[0,0,"-180 mm"],"span":"760 mm"},
+ "scenes":[{"title":"Lift to clean","duration":"7 s","expect":["travel of guard under 20 mm"],"inputs":["probe.d <= guard.probe_d"],
+  "steps":[{"t":"0.6 s","for":"2.4 s","drive":"guard_in","to":"75 mm","most":"40 N","hand":false,"button":"Pull it up"},{"t":"3.6 s","for":"2.4 s","drive":"guard_in","to":0,"most":"40 N","hand":false,"button":"Let it down"}]}]}

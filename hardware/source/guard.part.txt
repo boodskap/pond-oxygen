@@ -1,0 +1,49 @@
+partdown 3
+part "Probe guard" {
+  material "PETG"
+  color "#3f7f93"
+  made by print(walls: 5, infill: 60)
+  or made by print(walls: 5, infill: 60), material "ASA"
+  // rough: 30 mm comes from the maker's drawing of the two-piece model. Measure your probe
+  param probe_d = 30 mm in 20..50 mm "Probe diameter"
+  param wall = 4.4 mm in 3..6 mm "Wall thickness"
+  param reach = 25 mm in 15..40 mm "Ring stands this far below the probe"
+  param height = 150 mm in 120..200 mm "Height"
+  let bore = probe_d + 0.7 mm
+  let outer = bore + 2 * wall
+  let window_top = reach + 26 mm
+
+  // Sleeve that the probe slides into, open at both ends
+  sketch ring_plan on xy { ring = circle(d: outer) - circle(d: bore) }
+  sleeve = extrude(ring_plan, height)
+  // Two lugs for the cord. Their undersides slope, so they print without supports
+  sketch lug_plan on xz {
+    a = polygon([[bore / 2 + 1 mm, height], [bore / 2 + 1 mm, height - 44 mm], [outer / 2 + 13 mm, height - 24 mm], [outer / 2 + 13 mm, height - 4 mm], [outer / 2 + 9 mm, height]])
+    b = polygon([[-bore / 2 - 1 mm, height], [-bore / 2 - 1 mm, height - 44 mm], [-outer / 2 - 13 mm, height - 24 mm], [-outer / 2 - 13 mm, height - 4 mm], [-outer / 2 - 9 mm, height]])
+  }
+  lugs = extrude(lug_plan, 9 mm, both: true)
+  // Four windows let the water through and a soft cloth in. Their pointed tops need no supports
+  let half = 10 mm
+  let window = [[-half, 8 mm], [half, 8 mm], [half, window_top - half], [0, window_top], [-half, window_top - half]]
+  sketch front_window on xz { opening = polygon(window) }
+  front_windows = cut(front_window)
+  sketch side_window on yz { opening = polygon(window) }
+  side_windows = cut(side_window)
+  // Slit that lets two cable ties squeeze the sleeve onto the probe
+  // why: it runs from a window to the open top, so that the whole sleeve closes and not only its rim
+  sketch slit_plan on xz { slit = rect(3 mm, height, center: [0, window_top - 6 mm + height / 2]) }
+  slit = cut(slit_plan, depth: outer)
+  // Grooves that keep the ties in place
+  sketch grooves_plan on xz {
+    low = rect(1.2 mm, 5.6 mm, center: [outer / 2 - 0.1 mm, window_top + 9 mm])
+    high = rect(1.2 mm, 5.6 mm, center: [outer / 2 - 0.1 mm, height - 50 mm])
+  }
+  tie_grooves = cut(grooves_plan, axis: y)
+  // Holes for the cord, rounded so that they don't cut it
+  cord_holes = hole(lugs.front, at: [[outer / 2 + 6 mm, height - 14 mm], [-outer / 2 - 6 mm, height - 14 mm]], d: 6.5 mm, countersink_d: 8.5 mm)
+  soft_ring = chamfer(edges(sleeve.bottom, sleeve.sides), 0.6 mm)
+
+  frame probe_face = place(origin: [0, 0, reach], z: [0, 0, 1], x: [1, 0, 0])
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(sleeve.bottom, at: [0, 0])
+}

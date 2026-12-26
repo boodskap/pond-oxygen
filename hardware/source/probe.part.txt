@@ -1,0 +1,18 @@
+partdown 3
+part "Oxygen probe" {
+  bought
+  designation "Optical dissolved oxygen probe, RS485, 10-30 V, with 5 m cable (Renke RS-LDO-N01 or DFRobot SEN0680)"
+  mass 350 g
+  color "#c3c8cc"
+  // rough: 30 mm and 170 mm are from the maker's drawing of the two-piece model. The rest is judged by eye, the weight is a guess
+  param d = 30 mm in 20..50 mm "Diameter"
+  param length = 170 mm in 100..250 mm "Length without its cable gland"
+  sketch profile on xz {
+    half = polygon([[0, 0], [d / 2 - 4 mm, 0], [d / 2 - 4 mm, 11 mm], [d / 2, 12 mm], [d / 2, length - 14 mm], [13.3 mm, length - 14 mm], [13.3 mm, length], [9 mm, length], [9 mm, length + 22 mm], [4 mm, length + 28 mm], [0, length + 28 mm]])
+  }
+  body = revolve(profile, axis: y)
+  // The dark cap with the sensitive film
+  color body.near([0, -d / 2 + 4 mm, 5 mm]) "#2a2d30"
+  color body.near([5 mm, 0, 0]) "#7d3346"
+  frame face = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

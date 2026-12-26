@@ -1,0 +1,47 @@
+{
+ "title": "Cord pulled hard",
+ "format": "5.159",
+ "target": 2,
+ "body": "guard",
+ "inputs": [],
+ "partMaterial": "PETG",
+ "madeFor": {
+  "loads": "source=d27h7e12166136261;axis=z;parts=4q21q,1,0 5gjkq,1,0 acm94,1,0 bo0cc,1,1 bvfjw,1,0 ddtuj,1,0 f15ex,1,0 fw2b1,1,0 i603r,1,0 m90os,1,0 mjtdy,1,0 n3jws,1,0 ojxsz,1,0 rvfg0,1,0 stak5,1,0 uojy0,5,0 xkjmi,1,0 xv9kv,3,0;bo0cc:contact=-32.8,32.8,-15,15 -19.8,19.7,-14.9,14.9 0,150,25,150;#=1s8j5zr",
+  "strength": "formed=",
+  "answer": "source=d27h7e12166136261;axis=z;solid=472796400;strength=497614141;up=[0,0,1];asked=1088626045;seconds=8"
+ },
+ "partBox": [
+  [-32.75,-19.75,0],
+  [32.75,19.75,150]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": 0,
+ "temperature": "40 °C",
+ "clamps": [
+  {
+   "name": "Bottom ring stuck",
+   "faces": [
+    "sleeve flat [0,0,-1] from [-19.14,-19.14,0] to [19.14,19.14,0] 0t7z-lpm3-24-@c7ln"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Cord left",
+   "faces": [
+    "cord_holes hole [0,-1,0] from [-29,-3.5,132.75] to [-22.5,4.5,139.25] 0t7z-m3x4-314-rddh-@mzmy"
+   ],
+   "force": [0,0,"100 N"],
+   "supports": false
+  },
+  {
+   "name": "Cord right",
+   "faces": [
+    "cord_holes hole [0,-1,0] from [22.5,-3.5,132.75] to [29,4.5,139.25] 0t7z-s0yb-314-le7c-@o4sh"
+   ],
+   "force": [0,0,"100 N"],
+   "supports": false
+  }
+ ]
+}

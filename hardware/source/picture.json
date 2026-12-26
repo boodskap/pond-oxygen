@@ -1,0 +1,2793 @@
+{
+ "model": "model.json",
+ "out": "out",
+ "looks": {
+  "tray": "teal",
+  "shelf": "white",
+  "panel": "solar_panel",
+  "battery": "lipo",
+  "radio": "pcb_black",
+  "lora": "pcb_black",
+  "board": "pcb",
+  "terminal": "green",
+  "*_plug": "cream",
+  "heat_switch": "cream",
+  "gland": "dark",
+  "cable": "black",
+  "pole": "steel",
+  "probe": "steel",
+  "guard": "blue"
+ },
+ "cutaway": {
+  "cut": [
+   "base",
+   "hood",
+   "tray",
+   "shade",
+   "spacers",
+   "wire_sleeve",
+   "shelf",
+   "panel",
+   "gland",
+   "water",
+   "mud"
+  ],
+  "plane": {
+   "axis": "y",
+   "at": 0,
+   "remove": "-"
+  },
+  "view": [
+   0.5,
+   -1,
+   0.16
+  ],
+  "labels": {
+   "panel": [
+    "Solar panel",
+    "charges the battery",
+    "r"
+   ],
+   "hood": [
+    "Printed hood",
+    "sheds rain",
+    "l"
+   ],
+   "terminal": [
+    "Screw terminal",
+    "takes the probe's wires",
+    "l"
+   ],
+   "board": [
+    "Circuit board",
+    "15 V and RS485",
+    "l"
+   ],
+   "lora": [
+    "XIAO + LoRa radio",
+    "sends the values",
+    "r"
+   ],
+   "battery": [
+    "LiPo battery",
+    "under the tray",
+    "r"
+   ],
+   "shelf": [
+    "Shelf",
+    "on a pole or a wall",
+    "r"
+   ],
+   "gland": [
+    "Cable gland",
+    "holds the probe's cable",
+    "l"
+   ],
+   "cord1": [
+    "Cord",
+    "carries the guard, to the pole",
+    "l"
+   ],
+   "probe": [
+    "Oxygen probe",
+    "optical, on its own cable",
+    "r"
+   ],
+   "guard": [
+    "Printed probe guard",
+    "keeps mud and stones off",
+    "l"
+   ],
+   "pole": [
+    "Pole",
+    "two cable ties",
+    "r"
+   ],
+   "water": [
+    "Pond water",
+    "film stays under at low water",
+    "r"
+   ]
+  },
+  "scene": [
+   {
+    "name": "water",
+    "box": [
+     190,
+     210,
+     230
+    ],
+    "at": [
+     0,
+     20,
+     -295
+    ],
+    "look": "water"
+   },
+   {
+    "name": "mud",
+    "box": [
+     190,
+     210,
+     40
+    ],
+    "at": [
+     0,
+     20,
+     -430
+    ],
+    "look": "soil"
+   },
+   {
+    "name": "cord1",
+    "cylinder": [
+     1.7,
+     36
+    ],
+    "at": [
+     -25.4,
+     0,
+     -200
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "cord2",
+    "cylinder": [
+     1.7,
+     36
+    ],
+    "at": [
+     25.4,
+     0,
+     -200
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea0",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -25.4,
+     0.0,
+     -182.0
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea1",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -25.26,
+     0.51,
+     -181.11
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea2",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -25.13,
+     1.01,
+     -180.21
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea3",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -24.99,
+     1.52,
+     -179.32
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea4",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -24.85,
+     2.02,
+     -178.42
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea5",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -24.72,
+     2.53,
+     -177.53
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea6",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -24.58,
+     3.03,
+     -176.63
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea7",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -24.44,
+     3.54,
+     -175.74
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea8",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -24.31,
+     4.04,
+     -174.84
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea9",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -24.17,
+     4.55,
+     -173.95
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea10",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -24.03,
+     5.05,
+     -173.05
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea11",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -23.89,
+     5.56,
+     -172.16
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea12",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -23.76,
+     6.06,
+     -171.26
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea13",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -23.62,
+     6.57,
+     -170.37
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea14",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -23.48,
+     7.07,
+     -169.47
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea15",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -23.35,
+     7.58,
+     -168.58
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea16",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -23.21,
+     8.08,
+     -167.68
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea17",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -23.07,
+     8.59,
+     -166.79
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea18",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -22.94,
+     9.09,
+     -165.89
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea19",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -22.8,
+     9.6,
+     -165.0
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea20",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -22.66,
+     10.11,
+     -164.11
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea21",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -22.53,
+     10.61,
+     -163.21
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea22",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -22.39,
+     11.12,
+     -162.32
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea23",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -22.25,
+     11.62,
+     -161.42
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea24",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -22.12,
+     12.13,
+     -160.53
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea25",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -21.98,
+     12.63,
+     -159.63
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea26",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -21.84,
+     13.14,
+     -158.74
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea27",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -21.71,
+     13.64,
+     -157.84
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea28",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -21.57,
+     14.15,
+     -156.95
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea29",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -21.43,
+     14.65,
+     -156.05
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea30",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -21.29,
+     15.16,
+     -155.16
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea31",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -21.16,
+     15.66,
+     -154.26
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea32",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -21.02,
+     16.17,
+     -153.37
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea33",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -20.88,
+     16.67,
+     -152.47
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea34",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -20.75,
+     17.18,
+     -151.58
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea35",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -20.61,
+     17.68,
+     -150.68
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea36",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -20.47,
+     18.19,
+     -149.79
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea37",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -20.34,
+     18.69,
+     -148.89
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea38",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -20.2,
+     19.2,
+     -148.0
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea39",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -20.06,
+     19.71,
+     -147.11
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea40",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -19.93,
+     20.21,
+     -146.21
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea41",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -19.79,
+     20.72,
+     -145.32
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea42",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -19.65,
+     21.22,
+     -144.42
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea43",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -19.52,
+     21.73,
+     -143.53
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea44",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -19.38,
+     22.23,
+     -142.63
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea45",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -19.24,
+     22.74,
+     -141.74
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea46",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -19.11,
+     23.24,
+     -140.84
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea47",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -18.97,
+     23.75,
+     -139.95
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea48",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -18.83,
+     24.25,
+     -139.05
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea49",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -18.69,
+     24.76,
+     -138.16
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea50",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -18.56,
+     25.26,
+     -137.26
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea51",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -18.42,
+     25.77,
+     -136.37
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea52",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -18.28,
+     26.27,
+     -135.47
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea53",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -18.15,
+     26.78,
+     -134.58
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea54",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -18.01,
+     27.28,
+     -133.68
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea55",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -17.87,
+     27.79,
+     -132.79
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea56",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -17.74,
+     28.29,
+     -131.89
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea57",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -17.6,
+     28.8,
+     -131.0
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea58",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -17.46,
+     29.31,
+     -130.11
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea59",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -17.33,
+     29.81,
+     -129.21
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea60",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -17.19,
+     30.32,
+     -128.32
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea61",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -17.05,
+     30.82,
+     -127.42
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea62",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -16.92,
+     31.33,
+     -126.53
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea63",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -16.78,
+     31.83,
+     -125.63
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea64",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -16.64,
+     32.34,
+     -124.74
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea65",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -16.51,
+     32.84,
+     -123.84
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea66",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -16.37,
+     33.35,
+     -122.95
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea67",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -16.23,
+     33.85,
+     -122.05
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea68",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -16.09,
+     34.36,
+     -121.16
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea69",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -15.96,
+     34.86,
+     -120.26
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea70",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -15.82,
+     35.37,
+     -119.37
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea71",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -15.68,
+     35.87,
+     -118.47
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea72",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -15.55,
+     36.38,
+     -117.58
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea73",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -15.41,
+     36.88,
+     -116.68
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea74",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -15.27,
+     37.39,
+     -115.79
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea75",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -15.14,
+     37.89,
+     -114.89
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea76",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -15.0,
+     38.4,
+     -114.0
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea77",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -14.86,
+     38.91,
+     -113.11
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea78",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -14.73,
+     39.41,
+     -112.21
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea79",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -14.59,
+     39.92,
+     -111.32
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea80",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -14.45,
+     40.42,
+     -110.42
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea81",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -14.32,
+     40.93,
+     -109.53
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea82",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -14.18,
+     41.43,
+     -108.63
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea83",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -14.04,
+     41.94,
+     -107.74
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea84",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -13.91,
+     42.44,
+     -106.84
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea85",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -13.77,
+     42.95,
+     -105.95
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea86",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -13.63,
+     43.45,
+     -105.05
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea87",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -13.49,
+     43.96,
+     -104.16
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea88",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -13.36,
+     44.46,
+     -103.26
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea89",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -13.22,
+     44.97,
+     -102.37
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea90",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -13.08,
+     45.47,
+     -101.47
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea91",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -12.95,
+     45.98,
+     -100.58
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea92",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -12.81,
+     46.48,
+     -99.68
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea93",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -12.67,
+     46.99,
+     -98.79
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea94",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -12.54,
+     47.49,
+     -97.89
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropea95",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     -12.4,
+     48.0,
+     -97.0
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb0",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     25.4,
+     0.0,
+     -182.0
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb1",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     25.26,
+     0.51,
+     -181.11
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb2",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     25.13,
+     1.01,
+     -180.21
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb3",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     24.99,
+     1.52,
+     -179.32
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb4",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     24.85,
+     2.02,
+     -178.42
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb5",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     24.72,
+     2.53,
+     -177.53
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb6",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     24.58,
+     3.03,
+     -176.63
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb7",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     24.44,
+     3.54,
+     -175.74
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb8",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     24.31,
+     4.04,
+     -174.84
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb9",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     24.17,
+     4.55,
+     -173.95
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb10",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     24.03,
+     5.05,
+     -173.05
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb11",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     23.89,
+     5.56,
+     -172.16
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb12",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     23.76,
+     6.06,
+     -171.26
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb13",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     23.62,
+     6.57,
+     -170.37
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb14",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     23.48,
+     7.07,
+     -169.47
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb15",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     23.35,
+     7.58,
+     -168.58
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb16",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     23.21,
+     8.08,
+     -167.68
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb17",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     23.07,
+     8.59,
+     -166.79
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb18",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     22.94,
+     9.09,
+     -165.89
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb19",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     22.8,
+     9.6,
+     -165.0
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb20",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     22.66,
+     10.11,
+     -164.11
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb21",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     22.53,
+     10.61,
+     -163.21
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb22",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     22.39,
+     11.12,
+     -162.32
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb23",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     22.25,
+     11.62,
+     -161.42
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb24",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     22.12,
+     12.13,
+     -160.53
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb25",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     21.98,
+     12.63,
+     -159.63
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb26",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     21.84,
+     13.14,
+     -158.74
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb27",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     21.71,
+     13.64,
+     -157.84
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb28",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     21.57,
+     14.15,
+     -156.95
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb29",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     21.43,
+     14.65,
+     -156.05
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb30",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     21.29,
+     15.16,
+     -155.16
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb31",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     21.16,
+     15.66,
+     -154.26
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb32",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     21.02,
+     16.17,
+     -153.37
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb33",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     20.88,
+     16.67,
+     -152.47
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb34",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     20.75,
+     17.18,
+     -151.58
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb35",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     20.61,
+     17.68,
+     -150.68
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb36",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     20.47,
+     18.19,
+     -149.79
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb37",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     20.34,
+     18.69,
+     -148.89
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb38",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     20.2,
+     19.2,
+     -148.0
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb39",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     20.06,
+     19.71,
+     -147.11
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb40",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     19.93,
+     20.21,
+     -146.21
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb41",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     19.79,
+     20.72,
+     -145.32
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb42",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     19.65,
+     21.22,
+     -144.42
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb43",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     19.52,
+     21.73,
+     -143.53
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb44",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     19.38,
+     22.23,
+     -142.63
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb45",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     19.24,
+     22.74,
+     -141.74
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb46",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     19.11,
+     23.24,
+     -140.84
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb47",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     18.97,
+     23.75,
+     -139.95
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb48",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     18.83,
+     24.25,
+     -139.05
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb49",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     18.69,
+     24.76,
+     -138.16
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb50",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     18.56,
+     25.26,
+     -137.26
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb51",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     18.42,
+     25.77,
+     -136.37
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb52",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     18.28,
+     26.27,
+     -135.47
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb53",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     18.15,
+     26.78,
+     -134.58
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb54",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     18.01,
+     27.28,
+     -133.68
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb55",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     17.87,
+     27.79,
+     -132.79
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb56",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     17.74,
+     28.29,
+     -131.89
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb57",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     17.6,
+     28.8,
+     -131.0
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb58",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     17.46,
+     29.31,
+     -130.11
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb59",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     17.33,
+     29.81,
+     -129.21
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb60",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     17.19,
+     30.32,
+     -128.32
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb61",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     17.05,
+     30.82,
+     -127.42
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb62",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     16.92,
+     31.33,
+     -126.53
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb63",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     16.78,
+     31.83,
+     -125.63
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb64",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     16.64,
+     32.34,
+     -124.74
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb65",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     16.51,
+     32.84,
+     -123.84
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb66",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     16.37,
+     33.35,
+     -122.95
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb67",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     16.23,
+     33.85,
+     -122.05
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb68",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     16.09,
+     34.36,
+     -121.16
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb69",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     15.96,
+     34.86,
+     -120.26
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb70",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     15.82,
+     35.37,
+     -119.37
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb71",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     15.68,
+     35.87,
+     -118.47
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb72",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     15.55,
+     36.38,
+     -117.58
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb73",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     15.41,
+     36.88,
+     -116.68
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb74",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     15.27,
+     37.39,
+     -115.79
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb75",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     15.14,
+     37.89,
+     -114.89
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb76",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     15.0,
+     38.4,
+     -114.0
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb77",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     14.86,
+     38.91,
+     -113.11
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb78",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     14.73,
+     39.41,
+     -112.21
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb79",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     14.59,
+     39.92,
+     -111.32
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb80",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     14.45,
+     40.42,
+     -110.42
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb81",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     14.32,
+     40.93,
+     -109.53
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb82",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     14.18,
+     41.43,
+     -108.63
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb83",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     14.04,
+     41.94,
+     -107.74
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb84",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     13.91,
+     42.44,
+     -106.84
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb85",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     13.77,
+     42.95,
+     -105.95
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb86",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     13.63,
+     43.45,
+     -105.05
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb87",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     13.49,
+     43.96,
+     -104.16
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb88",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     13.36,
+     44.46,
+     -103.26
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb89",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     13.22,
+     44.97,
+     -102.37
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb90",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     13.08,
+     45.47,
+     -101.47
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb91",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     12.95,
+     45.98,
+     -100.58
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb92",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     12.81,
+     46.48,
+     -99.68
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb93",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     12.67,
+     46.99,
+     -98.79
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb94",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     12.54,
+     47.49,
+     -97.89
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "ropeb95",
+    "cylinder": [
+     1.7,
+     2.6
+    ],
+    "at": [
+     12.4,
+     48.0,
+     -97.0
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "knot",
+    "cylinder": [
+     18.2,
+     4
+    ],
+    "at": [
+     0,
+     61.6,
+     -97
+    ],
+    "look": "orange"
+   }
+  ]
+ },
+ "exploded": {
+  "hide": [
+   "pole"
+  ],
+  "view": [
+   0.6,
+   -1,
+   0.5
+  ],
+  "rows": [
+   "panel",
+   "shade",
+   [
+    "spacers",
+    "wire_sleeve"
+   ],
+   "hood",
+   [
+    "radio",
+    "lora"
+   ],
+   [
+    "battery_plug",
+    "solar_plug",
+    "heat_plug",
+    "terminal"
+   ],
+   "board",
+   "tray",
+   [
+    "battery",
+    "heat_switch"
+   ],
+   "base",
+   "shelf",
+   "gland",
+   "cable",
+   "probe",
+   "guard"
+  ],
+  "labels": {
+   "panel": [
+    "Solar panel",
+    "5 V, 60 mA, 68 × 37 mm"
+   ],
+   "shade": [
+    "Sunshade",
+    "printed"
+   ],
+   "spacers": [
+    "Spacers, wire sleeve",
+    "printed, air gap for cooling"
+   ],
+   "hood": [
+    "Hood",
+    "printed"
+   ],
+   "radio": [
+    "XIAO nRF52840",
+    "runs the program",
+    "r"
+   ],
+   "lora": [
+    "LoRa radio",
+    "Wio-SX1262, same kit",
+    "l"
+   ],
+   "terminal": [
+    "Screw terminal",
+    "4 ways, 3.5 mm apart",
+    "l"
+   ],
+   "board": [
+    "Circuit board",
+    "hardware/pcb",
+    "r"
+   ],
+   "tray": [
+    "Tray",
+    "printed"
+   ],
+   "battery": [
+    "LiPo battery",
+    "500 mAh, protected"
+   ],
+   "heat_switch": [
+    "Heat switch",
+    "KSD9700, 40 °C, N/C"
+   ],
+   "base": [
+    "Base",
+    "printed"
+   ],
+   "shelf": [
+    "Shelf",
+    "printed"
+   ],
+   "gland": [
+    "Cable gland",
+    "PG9, with its nut"
+   ],
+   "probe": [
+    "Oxygen probe",
+    "RS-LDO-N01-2 or SEN0680"
+   ],
+   "guard": [
+    "Probe guard",
+    "printed"
+   ],
+   "cable": [
+    "Probe's cable",
+    "4 wires, 5 m, 6 mm thick"
+   ]
+  }
+ }
+}
