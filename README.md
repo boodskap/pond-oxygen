@@ -44,6 +44,10 @@ flowchart LR
 
 The pictures are drawn from the 3D model, with the pole and the cable shown short. The case has to be well above the highest water. They show the [circuit board](#circuit-board); a hand-wired unit has the two radio boards stacked and loose parts instead. Small details on the bought parts are simplified, and your probe may look different.
 
+![Top and bottom of the circuit board](docs/images/pcb.png)
+
+![The board with the radio boards on it](docs/images/pcb_assembled.png)
+
 ## How it works
 
 Water plants make oxygen in daylight, and everything in the pond uses it up at night. So the oxygen is lowest around dawn, and that is when fish die. Warm and salty water also holds less of it: 14.6 mg/litre at 0 °C, but only 7.5 at 30 °C in fresh water.
@@ -219,9 +223,7 @@ The radio board uses D1 to D5 and D8 to D10, so leave those free.
 
 ## Circuit board
 
-![Top and bottom of the circuit board](docs/images/pcb.png)
-
-![The board with the radio boards on it](docs/images/pcb_assembled.png)
+The pictures of the board are [further up, beside the other pictures of the product](#how-it-fits-together).
 
 The board replaces the wiring above. The radio boards are the same bought ones, and the program does not change. The pictures of the radio boards are simplified.
 
